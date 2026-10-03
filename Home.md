@@ -1,0 +1,2 @@
+Welcome to the OpenWin-95 wiki!
+there is not much to cover about it just use it like you would use any other os and about the installation process it doesn’t need to be installed since it’s coded in html you just open it in the browser and you’re done 
